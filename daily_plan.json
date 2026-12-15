@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "timestamp": "2026-12-15T12:01:52Z",
+  "timestamp": "2026-12-15T12:30:17Z",
   "plan": {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "user_id": "you",
     "close_backfill": null,
     "sizing_mode": "matrix",
@@ -173,7 +173,7 @@
       },
       {
         "date": "2026-12-14",
-        "close": 45.0
+        "close": 44.06
       }
     ],
     "recent_days": [
@@ -441,69 +441,69 @@
       {
         "date": "2026-12-14",
         "day": "Mon",
-        "close": 45.0,
-        "chg_pct": -2.0,
+        "close": 44.06,
+        "chg_pct": -4.05,
         "streak": -1,
-        "ma40": 56.05,
-        "rsi14": 43.1
+        "ma40": 56.03,
+        "rsi14": 41.8
       }
     ],
     "calendar": {
       "next_opex": "2026-12-18",
-      "days_to_opex": 4,
+      "days_to_opex": 3,
       "next_witching": "2026-12-18",
-      "days_to_witching": 4,
+      "days_to_witching": 3,
       "next_nfp": "2026-12-31",
-      "days_to_nfp": 17,
+      "days_to_nfp": 16,
       "next_month_end": "2026-12-31",
-      "days_to_month_end": 17,
+      "days_to_month_end": 16,
       "next_quarter_end": "2026-12-31",
-      "days_to_quarter_end": 17,
+      "days_to_quarter_end": 16,
       "next_russell": "2027-06-25",
-      "days_to_russell": 193,
+      "days_to_russell": 192,
       "next_vix_expiry": "2026-12-16",
-      "days_to_vix_expiry": 2,
+      "days_to_vix_expiry": 1,
       "events": [
         {
           "event": "VIX expiry",
           "date": "2026-12-16",
-          "days": 2
+          "days": 1
         },
         {
           "event": "Monthly OPEX",
           "date": "2026-12-18",
-          "days": 4
+          "days": 3
         },
         {
           "event": "Quad-witching",
           "date": "2026-12-18",
-          "days": 4
+          "days": 3
         },
         {
           "event": "NFP (jobs)",
           "date": "2026-12-31",
-          "days": 17
+          "days": 16
         },
         {
           "event": "Month-end rebalance",
           "date": "2026-12-31",
-          "days": 17
+          "days": 16
         },
         {
           "event": "Quarter-end rebalance",
           "date": "2026-12-31",
-          "days": 17
+          "days": 16
         },
         {
           "event": "Russell reconstitution",
           "date": "2027-06-25",
-          "days": 193
+          "days": 192
         }
       ],
       "flags": [
-        "VIX expiry in 2d (2026-12-16)"
+        "VIX expiry in 1d (2026-12-16)"
       ],
-      "days_to_rebalance": 17,
+      "days_to_rebalance": 16,
       "next_rebalance": "2026-12-31"
     },
     "econ_calendar": {
@@ -511,38 +511,38 @@
         {
           "event": "FOMC decision",
           "date": "2026-12-16",
-          "days": 2
+          "days": 1
         },
         {
           "event": "PCE",
           "date": "2026-12-23",
-          "days": 9
+          "days": 8
         },
         {
           "event": "CPI",
           "date": "2027-01-13",
-          "days": 30
+          "days": 29
         },
         {
           "event": "FOMC decision",
           "date": "2027-01-27",
-          "days": 44
+          "days": 43
         },
         {
           "event": "FOMC decision",
           "date": "2027-03-17",
-          "days": 93
+          "days": 92
         }
       ],
       "flags": [
-        "FOMC decision in 2d (2026-12-16)"
+        "FOMC Day 1 today — decision tomorrow (2026-12-16)"
       ],
-      "summary": "FOMC decision in 2d (2026-12-16)",
+      "summary": "FOMC Day 1 today — decision tomorrow (2026-12-16)",
       "today": [],
       "next": {
         "event": "FOMC decision",
         "date": "2026-12-16",
-        "days": 2
+        "days": 1
       }
     },
     "scalp_plan": {
@@ -554,40 +554,40 @@
         {
           "rung": 1,
           "drop_pct": 5.0,
-          "entry": 42.75,
-          "strike": 37.0,
-          "otm_pct": 13.5,
-          "delta": -0.24,
-          "credit": 1.67,
+          "entry": 41.86,
+          "strike": 36.5,
+          "otm_pct": 12.8,
+          "delta": -0.25,
+          "credit": 1.74,
           "exit_buyback": [
-            0.84,
-            1.17
+            0.87,
+            1.22
           ]
         },
         {
           "rung": 2,
           "drop_pct": 8.0,
-          "entry": 41.4,
-          "strike": 36.0,
-          "otm_pct": 13.0,
+          "entry": 40.54,
+          "strike": 35.0,
+          "otm_pct": 13.7,
           "delta": -0.24,
-          "credit": 1.66,
+          "credit": 1.59,
           "exit_buyback": [
-            0.83,
-            1.16
+            0.8,
+            1.12
           ]
         },
         {
           "rung": 3,
           "drop_pct": 11.0,
-          "entry": 40.05,
-          "strike": 35.0,
-          "otm_pct": 12.6,
-          "delta": -0.25,
-          "credit": 1.65,
+          "entry": 39.21,
+          "strike": 34.0,
+          "otm_pct": 13.3,
+          "delta": -0.24,
+          "credit": 1.58,
           "exit_buyback": [
-            0.83,
-            1.16
+            0.79,
+            1.11
           ]
         }
       ],
@@ -600,9 +600,9 @@
       "note": "Exit = buy-to-close at +30–50% of credit. Credit est uses current VXN; a real spike prints richer."
     },
     "market": {
-      "tqqq_close": 45.0,
-      "vxn": 31.2,
-      "rsi": 43.0,
+      "tqqq_close": 44.06,
+      "vxn": 31.7,
+      "rsi": 42.0,
       "red_streak": 1,
       "green_streak": 0,
       "green_before_red": 1,
@@ -612,21 +612,23 @@
       "down_days_20d": 11,
       "condition": "1R",
       "regime": "DOWN",
-      "vs_10d_high_pct": -17.3,
-      "ret_5d_pct": -4.3,
-      "ret_40d_pct": -34.0,
-      "above_ma_200_pct": -31.2
+      "vs_10d_high_pct": -16.8,
+      "ret_5d_pct": -6.3,
+      "ret_40d_pct": -35.4,
+      "above_ma_200_pct": -32.6
     },
     "pre_market": {
-      "qqq_overnight_gap_pct": 0.12,
-      "news_shock_score": 0,
-      "news_top_stories": [],
+      "qqq_overnight_gap_pct": 0.95,
+      "news_shock_score": 2,
+      "news_top_stories": [
+        "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish."
+      ],
       "shock_level": "CAUTION"
     },
     "gate_results": {
       "drawdown_brake": {
         "pass": true,
-        "reason": "drawdown OK (0.1% from anchor)",
+        "reason": "drawdown OK (2.7% from anchor)",
         "size_mult": 1.0,
         "band": "GREEN"
       },
@@ -648,25 +650,25 @@
     },
     "drawdown_brake": {
       "band": "GREEN",
-      "anchor": 45.0,
-      "spot": 45.03,
-      "dd_pct": 0.1,
-      "reason": "drawdown OK (0.1% from anchor)"
+      "anchor": 44.06,
+      "spot": 45.27,
+      "dd_pct": 2.7,
+      "reason": "drawdown OK (2.7% from anchor)"
     },
     "flat_book": true,
     "atm_iv_source": "nasdaq chain",
-    "atm_iv": 80.9,
-    "hv_20d": 119.3,
-    "iv_hv": 0.68,
+    "atm_iv": 79.5,
+    "hv_20d": 119.8,
+    "iv_hv": 0.66,
     "iv_hv_mult": 0.5,
     "iv_hv_flag": "underpaid",
     "iv_percentile": 93.0,
     "size_mult": 0.5,
     "dip_armed": false,
-    "spot_reference": 45.03,
+    "spot_reference": 45.27,
     "spot_source": "live/pre-market",
-    "ladder_base": 45.0,
-    "ladder_base_alt": 45.03,
+    "ladder_base": 44.06,
+    "ladder_base_alt": 45.27,
     "ladder_base_source": "prior close",
     "strike_source": "nasdaq chain",
     "sizing_limiter": "matrix (regime×streak)",
@@ -678,54 +680,54 @@
       "portfolio cap (open units)": 12
     },
     "sizing_mult_notes": [
-      "IV/HV 0.68 underpaid ×0.5"
+      "IV/HV 0.66 underpaid ×0.5"
     ],
     "action": "GO at DOWN tier",
     "recommended_units": 2,
     "recommended_strike": 35.0,
-    "recommended_dte_days": 39,
+    "recommended_dte_days": 38,
     "batches": [
       {
         "units": 1,
-        "trigger_price": 43.47,
-        "trigger_price_alt": 43.68,
+        "trigger_price": 42.57,
+        "trigger_price_alt": 43.91,
         "drop_pct": 3.4,
-        "premium": 1.53
+        "premium": 1.65
       },
       {
         "units": 1,
-        "trigger_price": 43.2,
-        "trigger_price_alt": 43.23,
+        "trigger_price": 42.3,
+        "trigger_price_alt": 43.46,
         "drop_pct": 4.0,
-        "premium": 1.57
+        "premium": 1.69
       }
     ],
     "capital": {
       "mode": "cash_secured",
       "reserve_pct": 0.3,
-      "cap_total": 129774.0,
+      "cap_total": 129766.0,
       "already_committed": 0,
-      "available_for_new": 129774.0,
+      "available_for_new": 129766.0,
       "this_plan_will_use": 7000.0,
       "pct_of_cap": 5.4
     },
     "trace_json": {
       "version": "v2.6",
       "inputs": {
-        "tqqq_close": 45.0,
-        "vxn": 31.2,
-        "rsi": 43.0,
+        "tqqq_close": 44.06,
+        "vxn": 31.7,
+        "rsi": 42.0,
         "red_streak": 1,
         "green_before_red": 1,
         "high_10d": 54.43,
         "high_40d": 72.61,
         "low_40d": 41.2,
         "ma_200": 65.39,
-        "vs_10d_high_pct": -17.3,
-        "ret_5d_pct": -4.3,
-        "ret_40d_pct": -34.0,
-        "above_ma_200_pct": -31.2,
-        "capital": 482464.66
+        "vs_10d_high_pct": -16.8,
+        "ret_5d_pct": -6.3,
+        "ret_40d_pct": -35.4,
+        "above_ma_200_pct": -32.6,
+        "capital": 483422.04
       },
       "gates": {
         "layer1_v7": {
@@ -756,26 +758,26 @@
       },
       "strike_derivation": {
         "rule": "richest strike with |delta| ≤ 0.3 at spot (calibrated surface); live chain pick overrides",
-        "spot": 45.03,
+        "spot": 45.27,
         "delta_cap": 0.3,
         "plan_strike": 35.0,
-        "plan_strike_delta": -0.162,
-        "dte_target": 39
+        "plan_strike_delta": -0.158,
+        "dte_target": 38
       },
       "batches": [
         {
           "units": 1,
-          "trigger_price": 43.47,
-          "trigger_price_alt": 43.68,
+          "trigger_price": 42.57,
+          "trigger_price_alt": 43.91,
           "drop_pct": 3.4,
-          "premium": 1.53
+          "premium": 1.65
         },
         {
           "units": 1,
-          "trigger_price": 43.2,
-          "trigger_price_alt": 43.23,
+          "trigger_price": 42.3,
+          "trigger_price_alt": 43.46,
           "drop_pct": 4.0,
-          "premium": 1.57
+          "premium": 1.69
         }
       ],
       "positions_context": {
@@ -791,33 +793,33 @@
         "backtest_period_years": 16
       },
       "live_data": {
-        "live_spot": 45.00790023803711,
-        "live_spot_source": "yfinance_settled_close (post-close window)",
-        "live_chain_atm_iv": 0.808924,
+        "live_spot": 45.27,
+        "live_spot_source": "nasdaq_live_premarket",
+        "live_chain_atm_iv": 0.795391,
         "live_chain_atm_strike": 45.0,
-        "live_put_call_ratio": 0.63,
-        "live_put_call_ratio_oi": 0.51,
+        "live_put_call_ratio": 0.65,
+        "live_put_call_ratio_oi": 0.5,
         "live_pcr_detail": {
-          "pcr_volume": 0.63,
-          "pcr_oi": 0.51,
-          "put_volume": 131777,
-          "call_volume": 209141,
-          "put_oi": 691347,
-          "call_oi": 1365462
+          "pcr_volume": 0.65,
+          "pcr_oi": 0.5,
+          "put_volume": 94924,
+          "call_volume": 145885,
+          "put_oi": 696964,
+          "call_oi": 1383625
         },
         "live_chain_strike": 35.0,
-        "live_chain_bid": 1.49,
-        "live_chain_ask": 1.59,
-        "live_chain_mid": 1.54,
-        "live_chain_iv": 1.003,
-        "live_chain_delta": -0.163394,
+        "live_chain_bid": 1.38,
+        "live_chain_ask": 1.75,
+        "live_chain_mid": 1.565,
+        "live_chain_iv": 0.946872,
+        "live_chain_delta": -0.181135,
         "live_chain_expiry": "2027-01-22",
         "live_chain_identifier": "TQQQ  270122P00035000",
-        "live_chain_anchor_strike": 39.38191270828247,
+        "live_chain_anchor_strike": 39.611250000000005,
         "live_chain_anchor_otm": 0.125,
         "live_chain_pick_method": "tiger_native_delta",
         "live_chain_no_entry_reason": null,
-        "live_chain_note": "tiger native δ: picked $35 (δ=-0.163, IV=100.3%, target 0.2, cap 0.30); spot $45.01; 33 strikes w/ greeks",
+        "live_chain_note": "tiger native δ: picked $35 (δ=-0.181, IV=94.7%, target 0.2, cap 0.30); spot $45.27; 30 strikes w/ greeks",
         "news_mode": "CLEAR",
         "news_mode_source": "news control OFF",
         "news_mode_reasoning": "news is not read by any model (owner 2026-11-01)",
@@ -828,102 +830,86 @@
         "live_chain_delta_target": 0.2,
         "data_source": "tiger_chain(native δ) + nasdaq_spot/pcr",
         "data_age_seconds": 0,
-        "live_ts_ratio": 0.973,
-        "live_ts_vix": 24.13,
-        "live_ts_vix3m": 24.8,
+        "live_ts_ratio": 0.95,
+        "live_ts_vix": 23.8,
+        "live_ts_vix3m": 25.06,
         "live_ts_error": null,
         "live_chain_candidates": [
           {
             "strike": 30.0,
-            "bid": 0.74,
-            "ask": 0.91,
-            "mid": 0.82,
-            "iv": 1.0836,
-            "delta": -0.0879,
-            "oi": 1399
+            "bid": 0.54,
+            "ask": 1.02,
+            "mid": 0.78,
+            "iv": 1.0427,
+            "delta": -0.0952,
+            "oi": 1468
           },
           {
             "strike": 35.0,
-            "bid": 1.49,
-            "ask": 1.59,
-            "mid": 1.54,
-            "iv": 1.003,
-            "delta": -0.1634,
-            "oi": 981
+            "bid": 1.38,
+            "ask": 1.75,
+            "mid": 1.56,
+            "iv": 0.9469,
+            "delta": -0.1811,
+            "oi": 1001
           },
           {
             "strike": 40.0,
-            "bid": 2.58,
-            "ask": 2.76,
-            "mid": 2.67,
-            "iv": 0.8736,
-            "delta": -0.2652,
-            "oi": 441
+            "bid": 2.66,
+            "ask": 3.3,
+            "mid": 2.98,
+            "iv": 0.8793,
+            "delta": -0.3112,
+            "oi": 473
           },
           {
             "strike": 42.0,
-            "bid": 3.3,
-            "ask": 3.5,
-            "mid": 3.4,
-            "iv": 0.8896,
-            "delta": -0.323,
-            "oi": 65
+            "bid": 3.15,
+            "ask": 4.05,
+            "mid": 3.6,
+            "iv": 0.8275,
+            "delta": -0.3726,
+            "oi": 72
           },
           {
             "strike": 43.0,
-            "bid": 3.6,
-            "ask": 3.9,
-            "mid": 3.75,
-            "iv": 0.8607,
-            "delta": -0.3506,
-            "oi": 360
+            "bid": 3.45,
+            "ask": 4.3,
+            "mid": 3.88,
+            "iv": 0.7883,
+            "delta": -0.4067,
+            "oi": 892
           },
           {
             "strike": 44.0,
-            "bid": 4.05,
-            "ask": 4.3,
-            "mid": 4.17,
-            "iv": 0.8686,
-            "delta": -0.3803,
-            "oi": 31
-          },
-          {
-            "strike": 45.0,
-            "bid": 4.5,
-            "ask": 4.7,
-            "mid": 4.6,
-            "iv": 0.8089,
-            "delta": -0.4115,
-            "oi": 104
-          },
-          {
-            "strike": 46.0,
-            "bid": 4.95,
-            "ask": 5.25,
-            "mid": 5.1,
-            "iv": 0.8237,
-            "delta": -0.4421,
-            "oi": 60
+            "bid": 3.85,
+            "ask": 4.8,
+            "mid": 4.33,
+            "iv": 0.7751,
+            "delta": -0.4425,
+            "oi": 39
           }
         ],
         "existing_units": 0,
         "broker_snapshot_possibly_stale": false,
         "broker_snapshot_note": "Tiger position snapshot within refresh window",
-        "fetched_at_iso": "2026-12-14T20:30:06Z",
-        "fetched_at": 1797280206.865754
+        "fetched_at_iso": "2026-12-15T12:30:13Z",
+        "fetched_at": 1797337813.619463
       }
     },
-    "live_premium_bid": 1.49,
-    "live_premium_ask": 1.59,
-    "live_premium_iv": 1.003,
-    "live_premium_delta": -0.163394,
-    "engine_run_at_iso": "2026-12-14T20:30:08Z",
-    "engine_run_at": 1797280208.965755
+    "live_premium_bid": 1.38,
+    "live_premium_ask": 1.75,
+    "live_premium_iv": 0.946872,
+    "live_premium_delta": -0.181135,
+    "engine_run_at_iso": "2026-12-15T12:30:15Z",
+    "engine_run_at": 1797337815.838914
   },
   "pre_market": {
-    "timestamp": "2026-12-14 12:30:05 UTC",
-    "news_shock_score": 0,
-    "news_top_stories": [],
+    "timestamp": "2026-12-15 12:30:06 UTC",
+    "news_shock_score": 2,
+    "news_top_stories": [
+      "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish."
+    ],
     "event_alert": "",
     "regime": {
       "vxn": 0,
@@ -931,45 +917,45 @@
       "stage": 0,
       "climate": ""
     },
-    "qqq_overnight_gap_pct": 0.12,
+    "qqq_overnight_gap_pct": 0.95,
     "shock_level": "CAUTION",
     "reason": "all clear",
     "delta_cap": 0.27,
     "size_mult": 0.5,
     "news_mode_source": "vxn+cross_asset+bash",
-    "news_mode_reasoning": "FINAL=CAUTION. VXN[CLEAR]: VIX/VIX3M = 0.98 (normal contango). CrossAsset[CAUTION]: 2/4 risk-off confirms: GLD +0.78%, TLT +0.28%; 3m/10y normal (+64bp). Combine: single-signal CAUTION. Bash[CLEAR]: all clear. Merge: max-severity merge: classifier=CAUTION, bash(news+gap)=CLEAR → CAUTION.",
-    "news_mode_reasoning_plain": "News mode: CAUTION — sell at HALF size — premium is rich but stay careful. Volatility is calm — the fear-gauge term structure is normal (ratio 0.98). Some money is moving to safety (gold +0.78%, long bonds +0.28%). Headlines and the overnight gap are clean. We take the most cautious of these signals to set the day.",
+    "news_mode_reasoning": "FINAL=CAUTION. VXN[CLEAR]: VIX/VIX3M = 0.95 (normal contango). CrossAsset[CAUTION]: 2/4 risk-off confirms: UUP +0.43%, TLT +0.68%; 3m/10y normal (+60bp). Combine: single-signal CAUTION. Bash[CLEAR]: all clear. Merge: max-severity merge: classifier=CAUTION, bash(news+gap)=CLEAR → CAUTION.",
+    "news_mode_reasoning_plain": "News mode: CAUTION — sell at HALF size — premium is rich but stay careful. Volatility is calm — the fear-gauge term structure is normal (ratio 0.95). Some money is moving to safety (long bonds +0.68%, the dollar +0.43%). Headlines and the overnight gap are clean. We take the most cautious of these signals to set the day.",
     "vxn_term": {
       "ok": true,
-      "vix_front": 23.7,
-      "vix3m_back": 24.22,
-      "term_ratio": 0.979,
+      "vix_front": 23.8,
+      "vix3m_back": 25.06,
+      "term_ratio": 0.95,
       "term_inverted": false
     },
     "cross_asset": {
       "ok": true,
       "gld": {
-        "prev": 338.14,
-        "curr": 340.79,
-        "change_pct": 0.78
+        "prev": 340.79,
+        "curr": 335.36,
+        "change_pct": -1.59
       },
       "uup": {
-        "prev": 30.27,
-        "curr": 30.17,
-        "change_pct": -0.33
+        "prev": 30.17,
+        "curr": 30.3,
+        "change_pct": 0.43
       },
       "tlt": {
-        "prev": 81.55,
-        "curr": 81.78,
-        "change_pct": 0.28
+        "prev": 81.78,
+        "curr": 82.34,
+        "change_pct": 0.68
       },
-      "yield_10y": 4.883,
-      "yield_3m": 4.245,
-      "yield_5y": 4.734,
-      "spread_3m10y_bp": 64,
+      "yield_10y": 4.859,
+      "yield_3m": 4.263,
+      "yield_5y": 4.705,
+      "spread_3m10y_bp": 60,
       "spread_5y10y_bp": 15,
       "curve_inverted_3m10y": false
     },
-    "news_classifier_run_at": "2026-12-14T12:30:06.463463+00:00"
+    "news_classifier_run_at": "2026-12-15T12:30:07.539498+00:00"
   }
 }

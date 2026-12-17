@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "timestamp": "2026-12-17T12:02:28Z",
+  "timestamp": "2026-12-17T12:30:16Z",
   "plan": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "user_id": "you",
     "close_backfill": null,
     "sizing_mode": "matrix",
@@ -173,7 +173,7 @@
       },
       {
         "date": "2026-12-16",
-        "close": 46.05
+        "close": 45.45
       }
     ],
     "recent_days": [
@@ -441,112 +441,102 @@
       {
         "date": "2026-12-16",
         "day": "Wed",
-        "close": 46.05,
-        "chg_pct": 7.24,
+        "close": 45.45,
+        "chg_pct": 5.85,
         "streak": 1,
-        "ma40": 54.72,
-        "rsi14": 51.2
+        "ma40": 54.71,
+        "rsi14": 50.3
       }
     ],
     "calendar": {
       "next_opex": "2026-12-18",
-      "days_to_opex": 2,
+      "days_to_opex": 1,
       "next_witching": "2026-12-18",
-      "days_to_witching": 2,
+      "days_to_witching": 1,
       "next_nfp": "2026-12-31",
-      "days_to_nfp": 15,
+      "days_to_nfp": 14,
       "next_month_end": "2026-12-31",
-      "days_to_month_end": 15,
+      "days_to_month_end": 14,
       "next_quarter_end": "2026-12-31",
-      "days_to_quarter_end": 15,
+      "days_to_quarter_end": 14,
       "next_russell": "2027-06-25",
-      "days_to_russell": 191,
-      "next_vix_expiry": "2026-12-16",
-      "days_to_vix_expiry": 0,
+      "days_to_russell": 190,
+      "next_vix_expiry": "2027-01-13",
+      "days_to_vix_expiry": 27,
       "events": [
-        {
-          "event": "VIX expiry",
-          "date": "2026-12-16",
-          "days": 0
-        },
         {
           "event": "Monthly OPEX",
           "date": "2026-12-18",
-          "days": 2
+          "days": 1
         },
         {
           "event": "Quad-witching",
           "date": "2026-12-18",
-          "days": 2
+          "days": 1
         },
         {
           "event": "NFP (jobs)",
           "date": "2026-12-31",
-          "days": 15
+          "days": 14
         },
         {
           "event": "Month-end rebalance",
           "date": "2026-12-31",
-          "days": 15
+          "days": 14
         },
         {
           "event": "Quarter-end rebalance",
           "date": "2026-12-31",
-          "days": 15
+          "days": 14
+        },
+        {
+          "event": "VIX expiry",
+          "date": "2027-01-13",
+          "days": 27
         },
         {
           "event": "Russell reconstitution",
           "date": "2027-06-25",
-          "days": 191
+          "days": 190
         }
       ],
       "flags": [
-        "Monthly OPEX in 2d (2026-12-18)",
-        "Quad-witching in 2d (2026-12-18)",
-        "VIX expiry in 0d (2026-12-16)"
+        "Monthly OPEX in 1d (2026-12-18)",
+        "Quad-witching in 1d (2026-12-18)"
       ],
-      "days_to_rebalance": 15,
+      "days_to_rebalance": 14,
       "next_rebalance": "2026-12-31"
     },
     "econ_calendar": {
       "upcoming": [
         {
-          "event": "FOMC decision",
-          "date": "2026-12-16",
-          "days": 0
-        },
-        {
           "event": "PCE",
           "date": "2026-12-23",
-          "days": 7
+          "days": 6
         },
         {
           "event": "CPI",
           "date": "2027-01-13",
-          "days": 28
+          "days": 27
         },
         {
           "event": "FOMC decision",
           "date": "2027-01-27",
-          "days": 42
+          "days": 41
         },
         {
           "event": "FOMC decision",
           "date": "2027-03-17",
-          "days": 91
+          "days": 90
         }
       ],
-      "flags": [
-        "FOMC decision today (2026-12-16)"
-      ],
-      "summary": "FOMC decision today (2026-12-16)",
-      "today": [
-        "FOMC decision"
-      ],
+      "flags": [],
+      "summary": "no major macro events in the next 5d",
+      "today": [],
       "next": {
-        "event": "FOMC decision",
-        "date": "2026-12-16",
-        "days": 0
+        "event": "PCE",
+        "date": "2026-12-23",
+        "days": 6
       }
     },
     "scalp_plan": {
@@ -558,40 +548,40 @@
         {
           "rung": 1,
           "drop_pct": 5.0,
-          "entry": 43.75,
-          "strike": 38.0,
-          "otm_pct": 13.1,
+          "entry": 43.18,
+          "strike": 37.5,
+          "otm_pct": 13.2,
           "delta": -0.24,
-          "credit": 1.7,
+          "credit": 1.68,
           "exit_buyback": [
-            0.85,
-            1.19
+            0.84,
+            1.17
           ]
         },
         {
           "rung": 2,
           "drop_pct": 8.0,
-          "entry": 42.37,
-          "strike": 37.0,
+          "entry": 41.81,
+          "strike": 36.5,
           "otm_pct": 12.7,
           "delta": -0.25,
-          "credit": 1.7,
+          "credit": 1.67,
           "exit_buyback": [
-            0.85,
-            1.19
+            0.84,
+            1.17
           ]
         },
         {
           "rung": 3,
           "drop_pct": 11.0,
-          "entry": 40.98,
-          "strike": 35.5,
-          "otm_pct": 13.4,
+          "entry": 40.45,
+          "strike": 35.0,
+          "otm_pct": 13.5,
           "delta": -0.24,
-          "credit": 1.57,
+          "credit": 1.54,
           "exit_buyback": [
-            0.79,
-            1.1
+            0.77,
+            1.08
           ]
         }
       ],
@@ -604,9 +594,9 @@
       "note": "Exit = buy-to-close at +30–50% of credit. Credit est uses current VXN; a real spike prints richer."
     },
     "market": {
-      "tqqq_close": 46.05,
-      "vxn": 30.6,
-      "rsi": 51.0,
+      "tqqq_close": 45.45,
+      "vxn": 30.5,
+      "rsi": 50.0,
       "red_streak": 0,
       "green_streak": 1,
       "green_before_red": 1,
@@ -616,13 +606,13 @@
       "down_days_20d": 10,
       "condition": "GREEN",
       "regime": "DOWN",
-      "vs_10d_high_pct": -15.5,
-      "ret_5d_pct": -6.3,
-      "ret_40d_pct": -34.6,
-      "above_ma_200_pct": -29.5
+      "vs_10d_high_pct": -11.7,
+      "ret_5d_pct": -7.5,
+      "ret_40d_pct": -35.4,
+      "above_ma_200_pct": -30.4
     },
     "pre_market": {
-      "qqq_overnight_gap_pct": null,
+      "qqq_overnight_gap_pct": 1.91,
       "news_shock_score": 0,
       "news_top_stories": [],
       "shock_level": "CLEAR"
@@ -636,13 +626,13 @@
       },
       "v7": {
         "pass": false,
-        "reason": "10-day-high BRAKE active",
+        "reason": "40d-grind HALT (ret_40d=-35%)",
         "size_mult": 0
       },
       "empirical": {
-        "pass": true,
-        "reason": "empirical gates pass",
-        "size_mult": 1.0
+        "pass": false,
+        "reason": "empirical: 5d return -7.5% < -7.0%",
+        "size_mult": 0.0
       },
       "news": {
         "pass": true,
@@ -653,93 +643,93 @@
     "drawdown_brake": {
       "band": "GREEN",
       "anchor": null,
-      "spot": 45.99,
+      "spot": 48.07,
       "dd_pct": null,
       "reason": "no active streak (no anchor)"
     },
     "flat_book": true,
     "atm_iv_source": "nasdaq chain",
-    "atm_iv": 74.4,
-    "hv_20d": 120.3,
-    "iv_hv": 0.62,
+    "atm_iv": 68.3,
+    "hv_20d": 119.3,
+    "iv_hv": 0.57,
     "iv_hv_mult": 0.5,
     "iv_hv_flag": "underpaid",
     "iv_percentile": 90.0,
     "size_mult": 0.5,
     "dip_armed": true,
-    "spot_reference": 45.99,
+    "spot_reference": 48.07,
     "spot_source": "live/pre-market",
-    "ladder_base": 45.99,
-    "ladder_base_alt": 46.05,
-    "ladder_base_source": "live/pre-market",
+    "ladder_base": 45.45,
+    "ladder_base_alt": 48.07,
+    "ladder_base_source": "prior close",
     "strike_source": "nasdaq chain",
     "sizing_limiter": "matrix (regime×streak)",
     "sizing_caps": {
       "matrix (regime×streak)": 2,
       "empirical cap (12)": 12,
       "hard cap (50)": 50,
-      "buying power": 37,
+      "buying power": 38,
       "portfolio cap (open units)": 12
     },
     "sizing_mult_notes": [
-      "IV/HV 0.62 underpaid ×0.5"
+      "IV/HV 0.57 underpaid ×0.5"
     ],
     "action": "GO at DOWN tier",
     "recommended_units": 2,
     "recommended_strike": 35.0,
-    "recommended_dte_days": 37,
+    "recommended_dte_days": 36,
     "batches": [
       {
         "units": 1,
-        "trigger_price": 44.98,
-        "trigger_price_alt": 45.13,
+        "trigger_price": 44.46,
+        "trigger_price_alt": 47.11,
         "drop_pct": 2.2,
-        "premium": 1.23
+        "premium": 1.24
       },
       {
         "units": 1,
-        "trigger_price": 44.62,
-        "trigger_price_alt": 44.67,
+        "trigger_price": 44.09,
+        "trigger_price_alt": 46.63,
         "drop_pct": 3.0,
-        "premium": 1.27
+        "premium": 1.28
       }
     ],
     "capital": {
       "mode": "cash_secured",
       "reserve_pct": 0.3,
-      "cap_total": 130092.0,
+      "cap_total": 133106.0,
       "already_committed": 0,
-      "available_for_new": 130092.0,
+      "available_for_new": 133106.0,
       "this_plan_will_use": 7000.0,
-      "pct_of_cap": 5.4
+      "pct_of_cap": 5.3
     },
     "trace_json": {
       "version": "v2.6",
       "inputs": {
-        "tqqq_close": 46.05,
-        "vxn": 30.6,
-        "rsi": 51.0,
+        "tqqq_close": 45.45,
+        "vxn": 30.5,
+        "rsi": 50.0,
         "red_streak": 0,
         "green_before_red": 1,
         "high_10d": 54.43,
         "high_40d": 72.61,
         "low_40d": 41.2,
         "ma_200": 65.35,
-        "vs_10d_high_pct": -15.5,
-        "ret_5d_pct": -6.3,
-        "ret_40d_pct": -34.6,
-        "above_ma_200_pct": -29.5,
-        "capital": 476018.23
+        "vs_10d_high_pct": -11.7,
+        "ret_5d_pct": -7.5,
+        "ret_40d_pct": -35.4,
+        "above_ma_200_pct": -30.4,
+        "capital": 485715.5
       },
       "gates": {
         "layer1_v7": {
           "pass": false,
-          "reason": "10-day-high BRAKE active",
+          "reason": "40d-grind HALT (ret_40d=-35%)",
           "size_mult": 0
         },
         "layer4_empirical": {
-          "pass": true,
-          "reason": "empirical gates pass"
+          "pass": false,
+          "reason": "empirical: 5d return -7.5% < -7.0%"
         },
         "layer5_news": {
           "pass": true,
@@ -754,32 +744,32 @@
         "final_mult": 0.5,
         "units_after_mult": 2,
         "empirical_cap": 12,
-        "bp_cap_units": 37,
+        "bp_cap_units": 38,
         "portfolio_cap_units": 12,
         "final_units": 2
       },
       "strike_derivation": {
         "rule": "richest strike with |delta| ≤ 0.3 at spot (calibrated surface); live chain pick overrides",
-        "spot": 45.99,
+        "spot": 48.07,
         "delta_cap": 0.3,
         "plan_strike": 35.0,
-        "plan_strike_delta": -0.142,
-        "dte_target": 37
+        "plan_strike_delta": -0.114,
+        "dte_target": 36
       },
       "batches": [
         {
           "units": 1,
-          "trigger_price": 44.98,
-          "trigger_price_alt": 45.13,
+          "trigger_price": 44.46,
+          "trigger_price_alt": 47.11,
           "drop_pct": 2.2,
-          "premium": 1.23
+          "premium": 1.24
         },
         {
           "units": 1,
-          "trigger_price": 44.62,
-          "trigger_price_alt": 44.67,
+          "trigger_price": 44.09,
+          "trigger_price_alt": 46.63,
           "drop_pct": 3.0,
-          "premium": 1.27
+          "premium": 1.28
         }
       ],
       "positions_context": {
@@ -795,33 +785,33 @@
         "backtest_period_years": 16
       },
       "live_data": {
-        "live_spot": 46.02000045776367,
-        "live_spot_source": "yfinance_settled_close (post-close window)",
-        "live_chain_atm_iv": 0.743777,
-        "live_chain_atm_strike": 46.0,
-        "live_put_call_ratio": 0.66,
-        "live_put_call_ratio_oi": 0.5,
+        "live_spot": 48.07,
+        "live_spot_source": "nasdaq_live_premarket",
+        "live_chain_atm_iv": 0.683373,
+        "live_chain_atm_strike": 48.0,
+        "live_put_call_ratio": 0.6,
+        "live_put_call_ratio_oi": 0.49,
         "live_pcr_detail": {
-          "pcr_volume": 0.66,
-          "pcr_oi": 0.5,
-          "put_volume": 133868,
-          "call_volume": 202721,
-          "put_oi": 726568,
-          "call_oi": 1451213
+          "pcr_volume": 0.6,
+          "pcr_oi": 0.49,
+          "put_volume": 81905,
+          "call_volume": 136720,
+          "put_oi": 695909,
+          "call_oi": 1408808
         },
         "live_chain_strike": 35.0,
-        "live_chain_bid": 1.19,
-        "live_chain_ask": 1.27,
-        "live_chain_mid": 1.23,
-        "live_chain_iv": 0.963848,
-        "live_chain_delta": -0.204723,
+        "live_chain_bid": 1.13,
+        "live_chain_ask": 1.37,
+        "live_chain_mid": 1.25,
+        "live_chain_iv": 0.947598,
+        "live_chain_delta": -0.151771,
         "live_chain_expiry": "2027-01-22",
         "live_chain_identifier": "TQQQ  270122P00035000",
-        "live_chain_anchor_strike": 40.26750040054321,
+        "live_chain_anchor_strike": 42.06125,
         "live_chain_anchor_otm": 0.125,
         "live_chain_pick_method": "tiger_native_delta",
         "live_chain_no_entry_reason": null,
-        "live_chain_note": "tiger native δ: picked $35 (δ=-0.205, IV=96.4%, target 0.2, cap 0.30); spot $46.02; 24 strikes w/ greeks",
+        "live_chain_note": "tiger native δ: picked $35 (δ=-0.152, IV=94.8%, target 0.2, cap 0.30); spot $48.07; 33 strikes w/ greeks",
         "news_mode": "CLEAR",
         "news_mode_source": "news control OFF",
         "news_mode_reasoning": "news is not read by any model (owner 2026-11-01)",
@@ -831,74 +821,92 @@
         "live_chain_delta_cap": 0.3,
         "live_chain_delta_target": 0.2,
         "data_source": "tiger_chain(native δ) + nasdaq_spot/pcr",
-        "data_age_seconds": 2,
-        "live_ts_ratio": 0.961,
-        "live_ts_vix": 23.35,
-        "live_ts_vix3m": 24.29,
+        "data_age_seconds": 0,
+        "live_ts_ratio": 0.898,
+        "live_ts_vix": 22.01,
+        "live_ts_vix3m": 24.51,
         "live_ts_error": null,
         "live_chain_candidates": [
           {
             "strike": 30.0,
-            "bid": 0.58,
-            "ask": 0.66,
-            "mid": 0.62,
-            "iv": 1.0335,
-            "delta": -0.1049,
-            "oi": 1485
+            "bid": 0.55,
+            "ask": 0.67,
+            "mid": 0.61,
+            "iv": 1.0483,
+            "delta": -0.0773,
+            "oi": 1509
           },
           {
             "strike": 35.0,
-            "bid": 1.19,
-            "ask": 1.27,
-            "mid": 1.23,
-            "iv": 0.9638,
-            "delta": -0.2047,
-            "oi": 3904
+            "bid": 1.13,
+            "ask": 1.37,
+            "mid": 1.25,
+            "iv": 0.9476,
+            "delta": -0.1518,
+            "oi": 3764
           },
           {
             "strike": 40.0,
-            "bid": 2.29,
-            "ask": 2.48,
-            "mid": 2.38,
-            "iv": 0.8842,
-            "delta": -0.3434,
-            "oi": 511
+            "bid": 1.71,
+            "ask": 2.84,
+            "mid": 2.27,
+            "iv": 0.8405,
+            "delta": -0.2662,
+            "oi": 513
           },
           {
             "strike": 42.0,
-            "bid": 2.84,
-            "ask": 3.15,
-            "mid": 3.0,
-            "iv": 0.8355,
-            "delta": -0.4095,
+            "bid": 2.38,
+            "ask": 3.25,
+            "mid": 2.81,
+            "iv": 0.7926,
+            "delta": -0.3255,
             "oi": 72
           },
           {
             "strike": 43.0,
-            "bid": 3.2,
-            "ask": 3.5,
-            "mid": 3.35,
-            "iv": 0.8205,
-            "delta": -0.4448,
-            "oi": 917
+            "bid": 2.73,
+            "ask": 3.7,
+            "mid": 3.21,
+            "iv": 0.7857,
+            "delta": -0.3595,
+            "oi": 916
+          },
+          {
+            "strike": 44.0,
+            "bid": 2.97,
+            "ask": 4.6,
+            "mid": 3.79,
+            "iv": 0.8031,
+            "delta": -0.3947,
+            "oi": 68
+          },
+          {
+            "strike": 45.0,
+            "bid": 3.65,
+            "ask": 4.4,
+            "mid": 4.03,
+            "iv": 0.7554,
+            "delta": -0.4308,
+            "oi": 136
           }
         ],
         "existing_units": 0,
         "broker_snapshot_possibly_stale": false,
         "broker_snapshot_note": "Tiger position snapshot within refresh window",
-        "fetched_at_iso": "2026-12-16T20:30:05Z",
-        "fetched_at": 1797453005.830335
+        "fetched_at_iso": "2026-12-17T12:30:13Z",
+        "fetched_at": 1797510613.119581
       }
     },
-    "live_premium_bid": 1.19,
-    "live_premium_ask": 1.27,
-    "live_premium_iv": 0.963848,
-    "live_premium_delta": -0.204723,
-    "engine_run_at_iso": "2026-12-16T20:30:08Z",
-    "engine_run_at": 1797453008.577602
+    "live_premium_bid": 1.13,
+    "live_premium_ask": 1.37,
+    "live_premium_iv": 0.947598,
+    "live_premium_delta": -0.151771,
+    "engine_run_at_iso": "2026-12-17T12:30:15Z",
+    "engine_run_at": 1797510615.164704
   },
   "pre_market": {
-    "timestamp": "2026-12-16 12:30:06 UTC",
+    "timestamp": "2026-12-17 12:30:06 UTC",
     "news_shock_score": 0,
     "news_top_stories": [],
     "event_alert": "",
@@ -908,45 +916,45 @@
       "stage": 0,
       "climate": ""
     },
-    "qqq_overnight_gap_pct": null,
+    "qqq_overnight_gap_pct": 1.91,
     "shock_level": "CLEAR",
     "reason": "all clear",
     "delta_cap": 0.3,
     "size_mult": 1.0,
     "news_mode_source": "vxn+cross_asset+bash",
-    "news_mode_reasoning": "FINAL=CLEAR. VXN[CLEAR]: VIX/VIX3M = 0.97 (normal contango). CrossAsset[CLEAR]: 0/4 risk-off (GLD+nan%/UUP+nan%/TLT+nan%); 3m/10y normal (+60bp). Combine: both signals CLEAR. Bash[CLEAR]: all clear. Merge: max-severity merge: classifier=CLEAR, bash(news+gap)=CLEAR → CLEAR.",
-    "news_mode_reasoning_plain": "News mode: CLEAR — trade normally (full size). Volatility is calm — the fear-gauge term structure is normal (ratio 0.97). No real flight to safety in gold / bonds / dollar. Headlines and the overnight gap are clean. We take the most cautious of these signals to set the day.",
+    "news_mode_reasoning": "FINAL=CLEAR. VXN[CLEAR]: VIX/VIX3M = 0.90 (normal contango). CrossAsset[CLEAR]: 1/4 risk-off confirms: UUP +0.79%; 3m/10y normal (+62bp). Combine: both signals CLEAR. Bash[CLEAR]: all clear. Merge: max-severity merge: classifier=CLEAR, bash(news+gap)=CLEAR → CLEAR.",
+    "news_mode_reasoning_plain": "News mode: CLEAR — trade normally (full size). Volatility is calm — the fear-gauge term structure is normal (ratio 0.90). Some money is moving to safety (the dollar +0.79%). Headlines and the overnight gap are clean. We take the most cautious of these signals to set the day.",
     "vxn_term": {
       "ok": true,
-      "vix_front": 24.44,
-      "vix3m_back": 25.06,
-      "term_ratio": 0.975,
+      "vix_front": 22.01,
+      "vix3m_back": 24.51,
+      "term_ratio": 0.898,
       "term_inverted": false
     },
     "cross_asset": {
       "ok": true,
       "gld": {
-        "prev": 335.36,
-        "curr": null,
-        "change_pct": null
+        "prev": 339.13,
+        "curr": 335.09,
+        "change_pct": -1.19
       },
       "uup": {
-        "prev": 30.3,
-        "curr": null,
-        "change_pct": null
+        "prev": 30.26,
+        "curr": 30.5,
+        "change_pct": 0.79
       },
       "tlt": {
-        "prev": 82.34,
-        "curr": null,
-        "change_pct": null
+        "prev": 82.33,
+        "curr": 81.64,
+        "change_pct": -0.84
       },
-      "yield_10y": 4.859,
-      "yield_3m": 4.263,
-      "yield_5y": 4.705,
-      "spread_3m10y_bp": 60,
-      "spread_5y10y_bp": 15,
+      "yield_10y": 4.895,
+      "yield_3m": 4.275,
+      "yield_5y": 4.725,
+      "spread_3m10y_bp": 62,
+      "spread_5y10y_bp": 17,
       "curve_inverted_3m10y": false
     },
-    "news_classifier_run_at": "2026-12-16T12:30:07.275749+00:00"
+    "news_classifier_run_at": "2026-12-17T12:30:07.443536+00:00"
   }
 }

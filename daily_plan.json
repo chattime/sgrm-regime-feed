@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-18T14:05:06Z",
+  "timestamp": "2026-12-18T20:30:09Z",
   "plan": {
     "as_of": "2026-12-18",
     "user_id": "you",
@@ -15,10 +15,6 @@
     "greed_day": false,
     "greed_brake_bypassed": false,
     "recent_closes": [
-      {
-        "date": "2026-10-22",
-        "close": 66.42
-      },
       {
         "date": "2026-10-23",
         "close": 66.29
@@ -174,18 +170,13 @@
       {
         "date": "2026-12-17",
         "close": 51.51
+      },
+      {
+        "date": "2026-12-18",
+        "close": 53.49
       }
     ],
     "recent_days": [
-      {
-        "date": "2026-11-05",
-        "day": "Thu",
-        "close": 50.47,
-        "chg_pct": -18.91,
-        "streak": -1,
-        "ma40": 72.93,
-        "rsi14": 30.2
-      },
       {
         "date": "2026-11-06",
         "day": "Fri",
@@ -446,6 +437,15 @@
         "streak": 2,
         "ma40": 54.18,
         "rsi14": 54.0
+      },
+      {
+        "date": "2026-12-18",
+        "day": "Fri",
+        "close": 53.49,
+        "chg_pct": 3.85,
+        "streak": 3,
+        "ma40": 53.86,
+        "rsi14": 54.6
       }
     ],
     "calendar": {
@@ -550,40 +550,40 @@
         {
           "rung": 1,
           "drop_pct": 5.0,
-          "entry": 48.93,
-          "strike": 43.0,
-          "otm_pct": 12.1,
+          "entry": 50.82,
+          "strike": 45.0,
+          "otm_pct": 11.5,
           "delta": -0.24,
-          "credit": 1.78,
+          "credit": 1.63,
           "exit_buyback": [
-            0.89,
-            1.24
+            0.82,
+            1.14
           ]
         },
         {
           "rung": 2,
           "drop_pct": 8.0,
-          "entry": 47.39,
-          "strike": 41.5,
-          "otm_pct": 12.4,
+          "entry": 49.21,
+          "strike": 43.5,
+          "otm_pct": 11.6,
           "delta": -0.24,
-          "credit": 1.69,
+          "credit": 1.56,
           "exit_buyback": [
-            0.84,
-            1.18
+            0.78,
+            1.09
           ]
         },
         {
           "rung": 3,
           "drop_pct": 11.0,
-          "entry": 45.84,
-          "strike": 40.0,
-          "otm_pct": 12.7,
+          "entry": 47.61,
+          "strike": 42.0,
+          "otm_pct": 11.8,
           "delta": -0.24,
-          "credit": 1.59,
+          "credit": 1.49,
           "exit_buyback": [
-            0.8,
-            1.12
+            0.74,
+            1.04
           ]
         }
       ],
@@ -596,22 +596,22 @@
       "note": "Exit = buy-to-close at +30–50% of credit. Credit est uses current VXN; a real spike prints richer."
     },
     "market": {
-      "tqqq_close": 51.51,
-      "vxn": 27.1,
-      "rsi": 54.0,
+      "tqqq_close": 53.49,
+      "vxn": 23.4,
+      "rsi": 55.0,
       "red_streak": 0,
-      "green_streak": 2,
-      "green_before_red": 2,
-      "up_days_10d": 5,
-      "down_days_10d": 5,
-      "up_days_20d": 10,
-      "down_days_20d": 10,
+      "green_streak": 3,
+      "green_before_red": 3,
+      "up_days_10d": 6,
+      "down_days_10d": 4,
+      "up_days_20d": 11,
+      "down_days_20d": 9,
       "condition": "GREEN",
-      "regime": "DOWN",
-      "vs_10d_high_pct": -2.2,
-      "ret_5d_pct": 16.1,
-      "ret_40d_pct": -29.1,
-      "above_ma_200_pct": -21.2
+      "regime": "SIDEWAYS",
+      "vs_10d_high_pct": -0.4,
+      "ret_5d_pct": 16.5,
+      "ret_40d_pct": -19.5,
+      "above_ma_200_pct": -18.2
     },
     "pre_market": {
       "qqq_overnight_gap_pct": -0.33,
@@ -628,7 +628,7 @@
       },
       "v7": {
         "pass": false,
-        "reason": "40d-grind HALT (ret_40d=-29%)",
+        "reason": "<85% of 200d MA HALT",
         "size_mult": 0
       },
       "empirical": {
@@ -645,88 +645,95 @@
     "drawdown_brake": {
       "band": "GREEN",
       "anchor": null,
-      "spot": 50.5,
+      "spot": 53.57,
       "dd_pct": null,
       "reason": "no active streak (no anchor)"
     },
     "flat_book": true,
     "atm_iv_source": "nasdaq chain",
-    "atm_iv": 74.8,
-    "hv_20d": 128.8,
-    "iv_hv": 0.58,
+    "atm_iv": 70.7,
+    "hv_20d": 126.8,
+    "iv_hv": 0.56,
     "iv_hv_mult": 0.5,
     "iv_hv_flag": "underpaid",
-    "iv_percentile": 69.0,
+    "iv_percentile": 41.0,
     "size_mult": 0.5,
     "dip_armed": true,
-    "spot_reference": 50.5,
+    "spot_reference": 53.57,
     "spot_source": "live/pre-market",
-    "ladder_base": 50.5,
-    "ladder_base_alt": 51.51,
-    "ladder_base_source": "live/pre-market",
+    "ladder_base": 53.49,
+    "ladder_base_alt": 53.57,
+    "ladder_base_source": "prior close",
     "strike_source": "nasdaq chain",
     "sizing_limiter": "matrix (regime×streak)",
     "sizing_caps": {
-      "matrix (regime×streak)": 2,
+      "matrix (regime×streak)": 5,
       "empirical cap (12)": 12,
       "hard cap (50)": 50,
-      "buying power": 32,
+      "buying power": 33,
       "portfolio cap (open units)": 12
     },
     "sizing_mult_notes": [
-      "IV/HV 0.58 underpaid ×0.5"
+      "IV/HV 0.56 underpaid ×0.5"
     ],
-    "action": "GO at DOWN tier",
-    "recommended_units": 2,
+    "action": "GO at SIDEWAYS tier",
+    "recommended_units": 5,
     "recommended_strike": 43.0,
     "recommended_dte_days": 35,
     "batches": [
       {
-        "units": 1,
-        "trigger_price": 49.46,
-        "trigger_price_alt": 50.48,
-        "drop_pct": 2.1,
-        "premium": 1.95
+        "units": 2,
+        "trigger_price": 52.96,
+        "trigger_price_alt": 53.03,
+        "drop_pct": 1.0,
+        "premium": 1.13
       },
       {
         "units": 1,
-        "trigger_price": 48.98,
-        "trigger_price_alt": 49.96,
+        "trigger_price": 52.48,
+        "trigger_price_alt": 52.5,
+        "drop_pct": 1.9,
+        "premium": 1.19
+      },
+      {
+        "units": 2,
+        "trigger_price": 51.89,
+        "trigger_price_alt": 51.96,
         "drop_pct": 3.0,
-        "premium": 2.04
+        "premium": 1.26
       }
     ],
     "capital": {
       "mode": "cash_secured",
       "reserve_pct": 0.3,
-      "cap_total": 139802.0,
+      "cap_total": 143655.0,
       "already_committed": 0,
-      "available_for_new": 139802.0,
-      "this_plan_will_use": 8600.0,
-      "pct_of_cap": 6.2
+      "available_for_new": 143655.0,
+      "this_plan_will_use": 21500.0,
+      "pct_of_cap": 15.0
     },
     "trace_json": {
       "version": "v2.6",
       "inputs": {
-        "tqqq_close": 51.51,
-        "vxn": 27.1,
-        "rsi": 54.0,
+        "tqqq_close": 53.49,
+        "vxn": 23.4,
+        "rsi": 55.0,
         "red_streak": 0,
-        "green_before_red": 2,
-        "high_10d": 51.64,
+        "green_before_red": 3,
+        "high_10d": 53.76,
         "high_40d": 72.36,
         "low_40d": 41.2,
-        "ma_200": 65.35,
-        "vs_10d_high_pct": -2.2,
-        "ret_5d_pct": 16.1,
-        "ret_40d_pct": -29.1,
-        "above_ma_200_pct": -21.2,
-        "capital": 509588.15
+        "ma_200": 65.37,
+        "vs_10d_high_pct": -0.4,
+        "ret_5d_pct": 16.5,
+        "ret_40d_pct": -19.5,
+        "above_ma_200_pct": -18.2,
+        "capital": 505104.1
       },
       "gates": {
         "layer1_v7": {
           "pass": false,
-          "reason": "40d-grind HALT (ret_40d=-29%)",
+          "reason": "<85% of 200d MA HALT",
           "size_mult": 0
         },
         "layer4_empirical": {
@@ -740,38 +747,45 @@
         }
       },
       "sizing": {
-        "regime_locked": "DOWN",
+        "regime_locked": "SIDEWAYS",
         "condition": "1RG",
-        "base_units_from_matrix": 5,
+        "base_units_from_matrix": 10,
         "final_mult": 0.5,
-        "units_after_mult": 2,
+        "units_after_mult": 5,
         "empirical_cap": 12,
-        "bp_cap_units": 32,
+        "bp_cap_units": 33,
         "portfolio_cap_units": 12,
-        "final_units": 2
+        "final_units": 5
       },
       "strike_derivation": {
         "rule": "richest strike with |delta| ≤ 0.3 at spot (calibrated surface); live chain pick overrides",
-        "spot": 50.5,
+        "spot": 53.57,
         "delta_cap": 0.3,
         "plan_strike": 43.0,
-        "plan_strike_delta": -0.218,
+        "plan_strike_delta": -0.147,
         "dte_target": 35
       },
       "batches": [
         {
-          "units": 1,
-          "trigger_price": 49.46,
-          "trigger_price_alt": 50.48,
-          "drop_pct": 2.1,
-          "premium": 1.95
+          "units": 2,
+          "trigger_price": 52.96,
+          "trigger_price_alt": 53.03,
+          "drop_pct": 1.0,
+          "premium": 1.13
         },
         {
           "units": 1,
-          "trigger_price": 48.98,
-          "trigger_price_alt": 49.96,
+          "trigger_price": 52.48,
+          "trigger_price_alt": 52.5,
+          "drop_pct": 1.9,
+          "premium": 1.19
+        },
+        {
+          "units": 2,
+          "trigger_price": 51.89,
+          "trigger_price_alt": 51.96,
           "drop_pct": 3.0,
-          "premium": 2.04
+          "premium": 1.26
         }
       ],
       "positions_context": {
@@ -787,33 +801,33 @@
         "backtest_period_years": 16
       },
       "live_data": {
-        "live_spot": 50.5,
-        "live_spot_source": "nasdaq_live_premarket",
-        "live_chain_atm_iv": 0.747724,
-        "live_chain_atm_strike": 50.5,
-        "live_put_call_ratio": 0.67,
+        "live_spot": 53.494998931884766,
+        "live_spot_source": "yfinance_settled_close (post-close window)",
+        "live_chain_atm_iv": 0.707132,
+        "live_chain_atm_strike": 53.5,
+        "live_put_call_ratio": 0.71,
         "live_put_call_ratio_oi": 0.49,
         "live_pcr_detail": {
-          "pcr_volume": 0.67,
+          "pcr_volume": 0.71,
           "pcr_oi": 0.49,
-          "put_volume": 200817,
-          "call_volume": 301608,
+          "put_volume": 205296,
+          "call_volume": 287322,
           "put_oi": 730299,
           "call_oi": 1477288
         },
         "live_chain_strike": 43.0,
-        "live_chain_bid": 1.4,
-        "live_chain_ask": 2.03,
-        "live_chain_mid": 1.7149999999999999,
+        "live_chain_bid": 1.08,
+        "live_chain_ask": 1.09,
+        "live_chain_mid": 1.085,
         "live_chain_iv": 0.829693,
         "live_chain_delta": -0.20039,
         "live_chain_expiry": "2027-01-22",
         "live_chain_identifier": "TQQQ  270122P00043000",
-        "live_chain_anchor_strike": 44.1875,
+        "live_chain_anchor_strike": 46.80812406539917,
         "live_chain_anchor_otm": 0.125,
         "live_chain_pick_method": "tiger_native_delta",
         "live_chain_no_entry_reason": null,
-        "live_chain_note": "tiger native δ: picked $43 (δ=-0.200, IV=83.0%, target 0.2, cap 0.30); spot $50.50; 34 strikes w/ greeks",
+        "live_chain_note": "tiger native δ: picked $43 (δ=-0.200, IV=83.0%, target 0.2, cap 0.30); spot $53.49; 34 strikes w/ greeks",
         "news_mode": "CLEAR",
         "news_mode_source": "news control OFF",
         "news_mode_reasoning": "news is not read by any model (owner 2026-11-01)",
@@ -824,169 +838,169 @@
         "live_chain_delta_target": 0.2,
         "data_source": "tiger_chain(native δ) + nasdaq_spot/pcr",
         "data_age_seconds": 0,
-        "live_ts_ratio": 0.941,
-        "live_ts_vix": 20.72,
-        "live_ts_vix3m": 22.01,
+        "live_ts_ratio": 0.857,
+        "live_ts_vix": 17.45,
+        "live_ts_vix3m": 20.35,
         "live_ts_error": null,
         "live_chain_candidates": [
           {
             "strike": 35.0,
-            "bid": 0.56,
-            "ask": 0.8,
-            "mid": 0.68,
+            "bid": 0.4,
+            "ask": 0.43,
+            "mid": 0.42,
             "iv": 1.0012,
             "delta": -0.0806,
             "oi": 1765
           },
           {
             "strike": 40.0,
-            "bid": 1.14,
-            "ask": 1.34,
-            "mid": 1.24,
+            "bid": 0.72,
+            "ask": 0.83,
+            "mid": 0.77,
             "iv": 0.8959,
             "delta": -0.1455,
             "oi": 517
           },
           {
             "strike": 41.0,
-            "bid": 0.86,
-            "ask": 1.89,
-            "mid": 1.38,
+            "bid": 0.82,
+            "ask": 0.95,
+            "mid": 0.89,
             "iv": 0.8716,
             "delta": -0.1618,
             "oi": 11
           },
           {
             "strike": 42.0,
-            "bid": 1.2,
-            "ask": 1.69,
-            "mid": 1.44,
+            "bid": 0.86,
+            "ask": 1.0,
+            "mid": 0.93,
             "iv": 0.8286,
             "delta": -0.1758,
             "oi": 69
           },
           {
             "strike": 43.0,
-            "bid": 1.4,
-            "ask": 2.03,
-            "mid": 1.71,
+            "bid": 1.08,
+            "ask": 1.09,
+            "mid": 1.08,
             "iv": 0.8297,
             "delta": -0.2004,
             "oi": 916
           },
           {
             "strike": 44.0,
-            "bid": 1.48,
-            "ask": 2.15,
-            "mid": 1.81,
+            "bid": 1.18,
+            "ask": 1.25,
+            "mid": 1.21,
             "iv": 0.7895,
             "delta": -0.2185,
             "oi": 63
           },
           {
             "strike": 45.0,
-            "bid": 2.1,
-            "ask": 2.42,
-            "mid": 2.26,
+            "bid": 1.36,
+            "ask": 1.42,
+            "mid": 1.39,
             "iv": 0.8149,
             "delta": -0.2505,
             "oi": 209
           },
           {
             "strike": 46.0,
-            "bid": 1.81,
-            "ask": 3.4,
-            "mid": 2.6,
+            "bid": 1.54,
+            "ask": 1.62,
+            "mid": 1.58,
             "iv": 0.8134,
             "delta": -0.2785,
             "oi": 73
           },
           {
             "strike": 47.0,
-            "bid": 2.36,
-            "ask": 3.25,
-            "mid": 2.8,
+            "bid": 1.7,
+            "ask": 1.82,
+            "mid": 1.76,
             "iv": 0.7811,
             "delta": -0.3038,
             "oi": 44
           },
           {
             "strike": 47.5,
-            "bid": 2.29,
-            "ask": 3.4,
-            "mid": 2.84,
+            "bid": 1.76,
+            "ask": 1.95,
+            "mid": 1.85,
             "iv": 0.753,
             "delta": -0.3161,
             "oi": 50
           },
           {
             "strike": 48.0,
-            "bid": 3.0,
-            "ask": 4.1,
-            "mid": 3.55,
+            "bid": 1.98,
+            "ask": 2.03,
+            "mid": 2.0,
             "iv": 0.8376,
             "delta": -0.3388,
             "oi": 304
           },
           {
             "strike": 48.5,
-            "bid": 2.9,
-            "ask": 4.65,
-            "mid": 3.78,
+            "bid": 1.96,
+            "ask": 2.2,
+            "mid": 2.08,
             "iv": 0.8383,
             "delta": -0.3534,
             "oi": 16
           },
           {
             "strike": 49.0,
-            "bid": 3.0,
-            "ask": 4.0,
-            "mid": 3.5,
+            "bid": 2.21,
+            "ask": 2.33,
+            "mid": 2.27,
             "iv": 0.7555,
             "delta": -0.3645,
             "oi": 382
           },
           {
             "strike": 49.5,
-            "bid": 2.92,
-            "ask": 4.75,
-            "mid": 3.83,
+            "bid": 2.33,
+            "ask": 2.57,
+            "mid": 2.45,
             "iv": 0.7717,
             "delta": -0.3813,
             "oi": 42
           },
           {
             "strike": 50.0,
-            "bid": 3.6,
-            "ask": 4.0,
-            "mid": 3.8,
+            "bid": 2.51,
+            "ask": 2.63,
+            "mid": 2.57,
             "iv": 0.728,
             "delta": -0.3967,
             "oi": 175
           },
           {
             "strike": 50.5,
-            "bid": 3.55,
-            "ask": 4.8,
-            "mid": 4.17,
+            "bid": 2.61,
+            "ask": 2.81,
+            "mid": 2.71,
             "iv": 0.7477,
             "delta": -0.4135,
             "oi": 1
           },
           {
             "strike": 51.0,
-            "bid": 3.2,
-            "ask": 4.55,
-            "mid": 3.88,
+            "bid": 2.75,
+            "ask": 2.97,
+            "mid": 2.86,
             "iv": 0.6606,
             "delta": -0.4323,
             "oi": 25
           },
           {
             "strike": 51.5,
-            "bid": 3.25,
-            "ask": 5.9,
-            "mid": 4.58,
+            "bid": 2.99,
+            "ask": 3.15,
+            "mid": 3.07,
             "iv": 0.7288,
             "delta": -0.4474,
             "oi": 2
@@ -995,16 +1009,16 @@
         "existing_units": 0,
         "broker_snapshot_possibly_stale": false,
         "broker_snapshot_note": "Tiger position snapshot within refresh window",
-        "fetched_at_iso": "2026-12-18T14:05:04Z",
-        "fetched_at": 1797602704.421976
+        "fetched_at_iso": "2026-12-18T20:30:06Z",
+        "fetched_at": 1797625806.889437
       }
     },
-    "live_premium_bid": 1.4,
-    "live_premium_ask": 2.03,
+    "live_premium_bid": 1.08,
+    "live_premium_ask": 1.09,
     "live_premium_iv": 0.829693,
     "live_premium_delta": -0.20039,
-    "engine_run_at_iso": "2026-12-18T14:05:06Z",
-    "engine_run_at": 1797602706.483386
+    "engine_run_at_iso": "2026-12-18T20:30:08Z",
+    "engine_run_at": 1797625808.809754
   },
   "pre_market": {
     "timestamp": "2026-12-18 12:30:10 UTC",

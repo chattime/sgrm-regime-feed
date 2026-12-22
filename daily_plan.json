@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-22T12:30:15Z",
+  "timestamp": "2026-12-22T13:00:09Z",
   "plan": {
     "as_of": "2026-12-22",
     "user_id": "you",
@@ -605,7 +605,7 @@
       "down_days_20d": 8,
       "condition": "GREEN",
       "regime": "RALLY",
-      "vs_10d_high_pct": -5.4,
+      "vs_10d_high_pct": -5.9,
       "ret_5d_pct": 23.0,
       "ret_40d_pct": -18.3,
       "above_ma_200_pct": -17.2
@@ -644,7 +644,7 @@
     "drawdown_brake": {
       "band": "GREEN",
       "anchor": null,
-      "spot": 52.11,
+      "spot": 51.83,
       "dd_pct": null,
       "reason": "no active streak (no anchor)"
     },
@@ -658,9 +658,9 @@
     "iv_percentile": 32.0,
     "size_mult": 0.5,
     "dip_armed": true,
-    "spot_reference": 52.11,
+    "spot_reference": 51.83,
     "spot_source": "live/pre-market",
-    "ladder_base": 52.11,
+    "ladder_base": 51.83,
     "ladder_base_alt": 54.19,
     "ladder_base_source": "live/pre-market",
     "strike_source": "nasdaq chain",
@@ -682,32 +682,32 @@
     "batches": [
       {
         "units": 2,
-        "trigger_price": 51.59,
+        "trigger_price": 51.31,
         "trigger_price_alt": 53.65,
         "drop_pct": 1.0,
-        "premium": 2.08
+        "premium": 2.14
       },
       {
         "units": 1,
-        "trigger_price": 51.09,
+        "trigger_price": 50.81,
         "trigger_price_alt": 53.11,
         "drop_pct": 2.0,
-        "premium": 2.19
+        "premium": 2.25
       },
       {
         "units": 1,
-        "trigger_price": 50.55,
+        "trigger_price": 50.27,
         "trigger_price_alt": 52.56,
         "drop_pct": 3.0,
-        "premium": 2.31
+        "premium": 2.37
       }
     ],
     "capital": {
       "mode": "cash_secured",
       "reserve_pct": 0.3,
-      "cap_total": 146074.0,
+      "cap_total": 145549.0,
       "already_committed": 0,
-      "available_for_new": 146074.0,
+      "available_for_new": 145549.0,
       "this_plan_will_use": 18400.0,
       "pct_of_cap": 12.6
     },
@@ -723,11 +723,11 @@
         "high_40d": 72.36,
         "low_40d": 41.2,
         "ma_200": 65.41,
-        "vs_10d_high_pct": -5.4,
+        "vs_10d_high_pct": -5.9,
         "ret_5d_pct": 23.0,
         "ret_40d_pct": -18.3,
         "above_ma_200_pct": -17.2,
-        "capital": 487033.89
+        "capital": 486069.8
       },
       "gates": {
         "layer1_v7": {
@@ -758,33 +758,33 @@
       },
       "strike_derivation": {
         "rule": "richest strike with |delta| ≤ 0.3 at spot (calibrated surface); live chain pick overrides",
-        "spot": 52.11,
+        "spot": 51.83,
         "delta_cap": 0.3,
         "plan_strike": 46.0,
-        "plan_strike_delta": -0.25,
+        "plan_strike_delta": -0.257,
         "dte_target": 38
       },
       "batches": [
         {
           "units": 2,
-          "trigger_price": 51.59,
+          "trigger_price": 51.31,
           "trigger_price_alt": 53.65,
           "drop_pct": 1.0,
-          "premium": 2.08
+          "premium": 2.14
         },
         {
           "units": 1,
-          "trigger_price": 51.09,
+          "trigger_price": 50.81,
           "trigger_price_alt": 53.11,
           "drop_pct": 2.0,
-          "premium": 2.19
+          "premium": 2.25
         },
         {
           "units": 1,
-          "trigger_price": 50.55,
+          "trigger_price": 50.27,
           "trigger_price_alt": 52.56,
           "drop_pct": 3.0,
-          "premium": 2.31
+          "premium": 2.37
         }
       ],
       "positions_context": {
@@ -800,7 +800,7 @@
         "backtest_period_years": 16
       },
       "live_data": {
-        "live_spot": 52.11,
+        "live_spot": 51.8284,
         "live_spot_source": "nasdaq_live_premarket",
         "live_chain_atm_iv": 0.641245,
         "live_chain_atm_strike": 52.0,
@@ -822,11 +822,11 @@
         "live_chain_delta": -0.199312,
         "live_chain_expiry": "2027-01-29",
         "live_chain_identifier": "TQQQ  270129P00046000",
-        "live_chain_anchor_strike": 45.59625,
+        "live_chain_anchor_strike": 45.34985,
         "live_chain_anchor_otm": 0.125,
         "live_chain_pick_method": "tiger_native_delta",
         "live_chain_no_entry_reason": null,
-        "live_chain_note": "tiger native δ: picked $46 (δ=-0.199, IV=72.5%, target 0.2, cap 0.30); spot $52.11; 54 strikes w/ greeks",
+        "live_chain_note": "tiger native δ: picked $46 (δ=-0.199, IV=72.5%, target 0.2, cap 0.30); spot $51.83; 54 strikes w/ greeks",
         "news_mode": "CLEAR",
         "news_mode_source": "news control OFF",
         "news_mode_reasoning": "news is not read by any model (owner 2026-11-01)",
@@ -836,9 +836,9 @@
         "live_chain_delta_cap": 0.3,
         "live_chain_delta_target": 0.2,
         "data_source": "tiger_chain(native δ) + nasdaq_spot/pcr",
-        "data_age_seconds": 0,
-        "live_ts_ratio": 0.892,
-        "live_ts_vix": 17.74,
+        "data_age_seconds": 1,
+        "live_ts_ratio": 0.89,
+        "live_ts_vix": 17.7,
         "live_ts_vix3m": 19.89,
         "live_ts_error": null,
         "live_chain_candidates": [
@@ -1089,16 +1089,16 @@
         "existing_units": 0,
         "broker_snapshot_possibly_stale": false,
         "broker_snapshot_note": "Tiger position snapshot within refresh window",
-        "fetched_at_iso": "2026-12-22T12:30:11Z",
-        "fetched_at": 1797942611.896201
+        "fetched_at_iso": "2026-12-22T13:00:05Z",
+        "fetched_at": 1797944405.971839
       }
     },
     "live_premium_bid": 1.05,
     "live_premium_ask": 2.18,
     "live_premium_iv": 0.725175,
     "live_premium_delta": -0.199312,
-    "engine_run_at_iso": "2026-12-22T12:30:14Z",
-    "engine_run_at": 1797942614.125041
+    "engine_run_at_iso": "2026-12-22T13:00:08Z",
+    "engine_run_at": 1797944408.954401
   },
   "pre_market": {
     "timestamp": "2026-12-22 12:30:05 UTC",

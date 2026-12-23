@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-23T12:01:32Z",
+  "timestamp": "2026-12-23T12:30:14Z",
   "plan": {
     "as_of": "2026-12-22",
     "user_id": "you",
@@ -1101,10 +1101,10 @@
     "engine_run_at": 1797971408.65648
   },
   "pre_market": {
-    "timestamp": "2026-12-22 12:30:05 UTC",
-    "news_shock_score": 2,
+    "timestamp": "2026-12-23 12:30:04 UTC",
+    "news_shock_score": 7,
     "news_top_stories": [
-      "Global chip stocks tumble after U.S. House passes sweeping export-control bill"
+      "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it."
     ],
     "event_alert": "",
     "regime": {
@@ -1113,37 +1113,37 @@
       "stage": 0,
       "climate": ""
     },
-    "qqq_overnight_gap_pct": -1.28,
-    "shock_level": "CAUTION",
-    "reason": "qqq_gap=-1.28% < -1.0%",
-    "delta_cap": 0.27,
-    "size_mult": 0.5,
+    "qqq_overnight_gap_pct": null,
+    "shock_level": "SHOCK",
+    "reason": "news_shock_score=7 >=7",
+    "delta_cap": 0.2,
+    "size_mult": 0.0,
     "news_mode_source": "vxn+cross_asset+bash",
-    "news_mode_reasoning": "FINAL=CAUTION. VXN[CLEAR]: VIX/VIX3M = 0.89 (normal contango). CrossAsset[CLEAR]: 0/4 risk-off (GLD-0.81%/UUP-2.62%/TLT-0.45%); 3m/10y normal (+71bp). Combine: both signals CLEAR. Bash[CAUTION]: qqq_gap=-1.28% < -1.0%. Merge: max-severity merge: classifier=CLEAR, bash(news+gap)=CAUTION → CAUTION.",
-    "news_mode_reasoning_plain": "News mode: CAUTION — sell at HALF size — premium is rich but stay careful. Volatility is calm — the fear-gauge term structure is normal (ratio 0.89). No real flight to safety in gold / bonds / dollar. Headlines / overnight flagged CAUTION: qqq_gap=-1.28% < -1.0%. We take the most cautious of these signals to set the day.",
+    "news_mode_reasoning": "FINAL=SHOCK. VXN[CLEAR]: VIX/VIX3M = 0.86 (normal contango). CrossAsset[CLEAR]: 0/4 risk-off (GLD+nan%/UUP+nan%/TLT+nan%); 3m/10y normal (+71bp). Combine: both signals CLEAR. Bash[SHOCK]: news_shock_score=7 >=7. Merge: max-severity merge: classifier=CLEAR, bash(news+gap)=SHOCK → SHOCK.",
+    "news_mode_reasoning_plain": "News mode: SHOCK — STAND DOWN — no new entries today. Volatility is calm — the fear-gauge term structure is normal (ratio 0.86). No real flight to safety in gold / bonds / dollar. Headlines / overnight flagged SHOCK: news_shock_score=7 >=7. We take the most cautious of these signals to set the day.",
     "vxn_term": {
       "ok": true,
-      "vix_front": 17.74,
+      "vix_front": 17.12,
       "vix3m_back": 19.89,
-      "term_ratio": 0.892,
+      "term_ratio": 0.861,
       "term_inverted": false
     },
     "cross_asset": {
       "ok": true,
       "gld": {
-        "prev": 333.99,
-        "curr": 331.29,
-        "change_pct": -0.81
+        "prev": 331.29,
+        "curr": null,
+        "change_pct": null
       },
       "uup": {
-        "prev": 30.49,
-        "curr": 29.69,
-        "change_pct": -2.62
+        "prev": 29.69,
+        "curr": null,
+        "change_pct": null
       },
       "tlt": {
-        "prev": 80.34,
-        "curr": 79.98,
-        "change_pct": -0.45
+        "prev": 79.98,
+        "curr": null,
+        "change_pct": null
       },
       "yield_10y": 5.01,
       "yield_3m": 4.303,
@@ -1152,6 +1152,6 @@
       "spread_5y10y_bp": 16,
       "curve_inverted_3m10y": false
     },
-    "news_classifier_run_at": "2026-12-22T12:30:06.223602+00:00"
+    "news_classifier_run_at": "2026-12-23T12:30:05.735943+00:00"
   }
 }

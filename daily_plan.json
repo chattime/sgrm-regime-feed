@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-25T14:05:11Z",
+  "timestamp": "2026-12-25T20:30:09Z",
   "plan": {
     "as_of": "2026-12-25",
     "user_id": "you",
@@ -793,8 +793,8 @@
         "backtest_period_years": 16
       },
       "live_data": {
-        "live_spot": 54.49,
-        "live_spot_source": "nasdaq_live_premarket",
+        "live_spot": 54.4900016784668,
+        "live_spot_source": "yfinance_settled_close (post-close window)",
         "live_chain_atm_iv": 0.502148,
         "live_chain_atm_strike": 54.5,
         "live_put_call_ratio": 0.78,
@@ -815,7 +815,7 @@
         "live_chain_delta": -0.200926,
         "live_chain_expiry": "2027-01-29",
         "live_chain_identifier": "TQQQ  270129P00047000",
-        "live_chain_anchor_strike": 47.67875,
+        "live_chain_anchor_strike": 47.67875146865845,
         "live_chain_anchor_otm": 0.125,
         "live_chain_pick_method": "tiger_native_delta",
         "live_chain_no_entry_reason": null,
@@ -829,7 +829,7 @@
         "live_chain_delta_cap": 0.3,
         "live_chain_delta_target": 0.2,
         "data_source": "tiger_chain(native δ) + nasdaq_spot/pcr",
-        "data_age_seconds": 1,
+        "data_age_seconds": 0,
         "live_ts_ratio": 0.792,
         "live_ts_vix": 14.82,
         "live_ts_vix3m": 18.71,
@@ -1064,16 +1064,16 @@
         "existing_units": 0,
         "broker_snapshot_possibly_stale": false,
         "broker_snapshot_note": "Tiger position snapshot within refresh window",
-        "fetched_at_iso": "2026-12-25T14:05:06Z",
-        "fetched_at": 1798207506.544475
+        "fetched_at_iso": "2026-12-25T20:30:06Z",
+        "fetched_at": 1798230606.872932
       }
     },
     "live_premium_bid": 1.24,
     "live_premium_ask": 1.41,
     "live_premium_iv": 0.627877,
     "live_premium_delta": -0.200926,
-    "engine_run_at_iso": "2026-12-25T14:05:11Z",
-    "engine_run_at": 1798207511.158604
+    "engine_run_at_iso": "2026-12-25T20:30:09Z",
+    "engine_run_at": 1798230609.276807
   },
   "pre_market": {
     "timestamp": "2026-12-25 12:30:05 UTC",

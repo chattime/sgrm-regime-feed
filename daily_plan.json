@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2026-12-25T13:00:10Z",
+  "timestamp": "2026-12-25T14:05:11Z",
   "plan": {
     "as_of": "2026-12-25",
     "user_id": "you",
@@ -829,7 +829,7 @@
         "live_chain_delta_cap": 0.3,
         "live_chain_delta_target": 0.2,
         "data_source": "tiger_chain(native δ) + nasdaq_spot/pcr",
-        "data_age_seconds": 0,
+        "data_age_seconds": 1,
         "live_ts_ratio": 0.792,
         "live_ts_vix": 14.82,
         "live_ts_vix3m": 18.71,
@@ -1064,16 +1064,16 @@
         "existing_units": 0,
         "broker_snapshot_possibly_stale": false,
         "broker_snapshot_note": "Tiger position snapshot within refresh window",
-        "fetched_at_iso": "2026-12-25T13:00:07Z",
-        "fetched_at": 1798203607.758173
+        "fetched_at_iso": "2026-12-25T14:05:06Z",
+        "fetched_at": 1798207506.544475
       }
     },
     "live_premium_bid": 1.24,
     "live_premium_ask": 1.41,
     "live_premium_iv": 0.627877,
     "live_premium_delta": -0.200926,
-    "engine_run_at_iso": "2026-12-25T13:00:09Z",
-    "engine_run_at": 1798203609.911525
+    "engine_run_at_iso": "2026-12-25T14:05:11Z",
+    "engine_run_at": 1798207511.158604
   },
   "pre_market": {
     "timestamp": "2026-12-25 12:30:05 UTC",

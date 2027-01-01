@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": "2027-01-01T12:30:19Z",
+  "timestamp": "2027-01-01T13:00:10Z",
   "plan": {
     "as_of": "2027-01-01",
     "user_id": "you",
@@ -1003,16 +1003,16 @@
         "existing_units": 0,
         "broker_snapshot_possibly_stale": false,
         "broker_snapshot_note": "Tiger position snapshot within refresh window",
-        "fetched_at_iso": "2027-01-01T12:30:14Z",
-        "fetched_at": 1798806614.682739
+        "fetched_at_iso": "2027-01-01T13:00:07Z",
+        "fetched_at": 1798808407.593992
       }
     },
     "live_premium_bid": 1.02,
     "live_premium_ask": 1.74,
     "live_premium_iv": 0.683615,
     "live_premium_delta": -0.205264,
-    "engine_run_at_iso": "2027-01-01T12:30:17Z",
-    "engine_run_at": 1798806617.641052
+    "engine_run_at_iso": "2027-01-01T13:00:10Z",
+    "engine_run_at": 1798808410.026176
   },
   "pre_market": {
     "timestamp": "2027-01-01 12:30:05 UTC",
